@@ -1,0 +1,16 @@
+#EXTM3U
+
+#EXTINF:-1 group-title="Movies",AMC
+http://23.239.31.26:8989/amc/index.m3u8
+
+#EXTINF:-1 group-title="Movies",AMC East
+http://41.223.30.230/AMC/index.m3u8
+
+#EXTINF:-1 group-title="Movies",FX
+http://138.121.15.230:9002/FX/index.m3u8
+
+#EXTINF:-1 group-title="Movies",FX USA
+http://23.237.104.106:8080/USA_FX/index.m3u8
+
+#EXTINF:-1 group-title="Movies",FXX USA
+http://23.237.104.106:8080/USA_FXX/index.m3u8
